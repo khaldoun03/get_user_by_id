@@ -1,0 +1,5 @@
+package com.example.arabic_flutter_architecture
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity: FlutterActivity()
